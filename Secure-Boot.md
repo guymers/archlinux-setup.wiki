@@ -16,6 +16,8 @@ Secure Boot: disabled (setup)
 # sbctl sign -s -o /usr/lib/systemd/boot/efi/systemd-bootx64.efi.signed /usr/lib/systemd/boot/efi/systemd-bootx64.efi
 ```
 
+Add `lockdown=integrity` to `/etc/kernel/cmdline`
+
 ```
 # systemd-cryptenroll --tpm2-device=list
 # systemd-cryptenroll /dev/sda3 --recovery-key
